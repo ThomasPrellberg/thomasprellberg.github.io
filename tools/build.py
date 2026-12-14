@@ -234,7 +234,7 @@ def people(pubs):
     body+=entry('PhD projects','My projects cover computer-assisted mathematical discovery, polymers and phase transitions, and positivity in algebraic combinatorics. Queen Mary’s project pages give further details, including application dates and funding.',
        [('Project descriptions',source+'cs--prof-thomas-prellberg/'),('Applications and funding',source+'complex-systems-phd-projects/')])
     old='https://webspace.maths.qmul.ac.uk/t.prellberg/'
-    students=[('Tom Roberts','Stochastic sampling techniques for lattice animals','https://qmro.qmul.ac.uk/xmlui/handle/123456789/121838'),('Anum Khalid','Generalised directed lattice paths in a strip',old+'khalid.pdf'),('Nils Haug','Scaling in lattice models of vesicles and polymers',old+'haug.pdf'),('Paul Mortimer','Lattice path enumeration on restricted domains',old+'mortimer.pdf')]
+    students=[('Tom Roberts','Stochastic sampling techniques for lattice animals','https://qmro.qmul.ac.uk/bitstreams/190a8484-3ebe-4a7d-9d54-45d65083bf1f/download'),('Anum Khalid','Generalised directed lattice paths in a strip',old+'khalid.pdf'),('Nils Haug','Scaling in lattice models of vesicles and polymers',old+'haug.pdf'),('Paul Mortimer','Lattice path enumeration on restricted domains',old+'mortimer.pdf')]
     body+='<section class="entry"><h2>Selected doctoral theses</h2><div><ul class="students">'+''.join(f'<li><strong>{s}</strong>{link(u,t,"","out")}</li>' for s,t,u in students)+'</ul></div></section>'
     internships='https://www.seresearch.qmul.ac.uk/news/5573/summer-research-internships-for-undergraduate-students/'
     body+=f'''<section class="entry"><h2>Undergraduate research</h2><div>
