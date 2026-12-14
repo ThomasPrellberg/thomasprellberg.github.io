@@ -1,0 +1,2562 @@
+[
+  {
+    "title": "Constraint satisfaction programming for the no-three-in-line problem",
+    "authors": [
+      "T. Prellberg"
+    ],
+    "year": 2027,
+    "date": "2027-01",
+    "online": "2026-08-14",
+    "venue": "Journal of Combinatorial Theory, Series A 225 (2027) 106244",
+    "journal": "Journal of Combinatorial Theory, Series A",
+    "volume": "225",
+    "pages": "106244",
+    "doi": "10.1016/j.jcta.2026.106244",
+    "type": "journal-article",
+    "qmro": "https://qmro.qmul.ac.uk/handle/123456789/131809",
+    "arxiv": "2602.07751",
+    "companion": "https://github.com/ThomasPrellberg/no-three-in-line---CP-SAT"
+  },
+  {
+    "authors": [
+      "T. Prellberg"
+    ],
+    "title": "A discrete wavefront construction for the no-three-in-line problem",
+    "year": 2026,
+    "date": "2026-12-07",
+    "arxiv": "2612.12629",
+    "type": "preprint",
+    "venue": "arXiv preprint",
+    "companion": "https://github.com/ThomasPrellberg/no-three-in-line-wavefront-certificate"
+  },
+  {
+    "title": "Three methods, one problem: classical and AI approaches to no-three-in-line",
+    "authors": [
+      "P. Ramanathan",
+      "T. Prellberg",
+      "M. J. Lewis",
+      "C. Beck",
+      "P. D. Joshi",
+      "R. A. Dandekar",
+      "R. Dandekar",
+      "S. Panat"
+    ],
+    "year": 2026,
+    "date": "2026-11-17",
+    "online": "2026-11-17",
+    "venue": "Frontiers in Artificial Intelligence 9 (2026) 1799444",
+    "journal": "Frontiers in Artificial Intelligence",
+    "volume": "9",
+    "pages": "1799444",
+    "doi": "10.3389/frai.2026.1799444",
+    "type": "journal-article",
+    "arxiv": "2512.11469"
+  },
+  {
+    "authors": [
+      "T. Prellberg"
+    ],
+    "title": "Enumeration of k-convex polyominoes by semi-perimeter",
+    "year": 2026,
+    "date": "2026-11-01",
+    "arxiv": "2611.02072",
+    "type": "preprint",
+    "venue": "arXiv preprint"
+  },
+  {
+    "authors": [
+      "T. Prellberg"
+    ],
+    "title": "A positivity conjecture of Prellberg and Stanton",
+    "year": 2026,
+    "date": "2026-10-08",
+    "arxiv": "2610.26878",
+    "type": "preprint",
+    "venue": "arXiv preprint"
+  },
+  {
+    "authors": [
+      "J. Aujla",
+      "T. Prellberg",
+      "N. Sandhu"
+    ],
+    "title": "Moment obstructions and continuum-to-discrete bounds for checkerboard no-three-in-line sets",
+    "year": 2026,
+    "date": "2026-09-11",
+    "arxiv": "2609.12340",
+    "type": "preprint",
+    "venue": "arXiv preprint"
+  },
+  {
+    "authors": [
+      "T. Prellberg"
+    ],
+    "title": "Cayley-graph density of Thompson’s group F: local deletions and finite-window bounds",
+    "year": 2026,
+    "date": "2026-09-10",
+    "arxiv": "2609.12290",
+    "type": "preprint",
+    "venue": "arXiv preprint"
+  },
+  {
+    "authors": [
+      "T. Prellberg"
+    ],
+    "title": "Three Irrationality Results for the Dilogarithm: Rhin–Viola and Viola–Zudilin Constructions at −1/4, 1/5, and −1/3",
+    "year": 2026,
+    "date": "2026-09-07",
+    "arxiv": "2609.06895",
+    "type": "preprint",
+    "venue": "arXiv preprint"
+  },
+  {
+    "authors": [
+      "T. Prellberg"
+    ],
+    "title": "Collision-Generated Compression for Homogeneous Keller Maps",
+    "year": 2026,
+    "date": "2026-08-12",
+    "arxiv": "2608.12543",
+    "type": "preprint",
+    "venue": "arXiv preprint"
+  },
+  {
+    "title": "Four Methods, One Problem: The No-Three-In-Line Problem",
+    "authors": [
+      "P. Ramanathan",
+      "T. Prellberg",
+      "P. D. Joshi",
+      "R. A. Dandekar",
+      "R. Dandekar",
+      "S. Panat"
+    ],
+    "year": 2026,
+    "venue": "3rd AI for Math Workshop: Toward Self-Evolving Scientific Agents, ICML (2026)",
+    "type": "workshop",
+    "qmro": "https://qmro.qmul.ac.uk/handle/123456789/132230",
+    "url": "https://openreview.net/forum?id=svadBHt6YN",
+    "date": "2026-06-17"
+  },
+  {
+    "authors": [
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "title": "Area and water-capacity statistics for upper hulls of Dyck paths",
+    "year": 2026,
+    "date": "2026-06-07",
+    "arxiv": "2606.08834",
+    "type": "preprint",
+    "venue": "arXiv preprint"
+  },
+  {
+    "authors": [
+      "T. Prellberg"
+    ],
+    "title": "No-three-in-line sets on the checkerboard grid",
+    "year": 2026,
+    "date": "2026-05-09",
+    "arxiv": "2605.09215",
+    "type": "preprint",
+    "venue": "arXiv preprint",
+    "companion": "https://github.com/ThomasPrellberg/checkerboard-no-three-in-line-certificate"
+  },
+  {
+    "authors": [
+      "Y. V. Fyodorov",
+      "B. A. Khoruzhenko",
+      "T. Prellberg"
+    ],
+    "title": "Zeros of conditional Gaussian analytic functions, random sub-unitary matrices and q-series",
+    "year": 2024,
+    "date": "2024-12-08",
+    "arxiv": "2412.06086",
+    "type": "preprint",
+    "venue": "arXiv preprint"
+  },
+  {
+    "title": "Improving convergence of generalised Rosenbluth sampling for branched polymer models by uniform sampling",
+    "authors": [
+      "T. Roberts",
+      "T. Prellberg"
+    ],
+    "year": 2024,
+    "date": "2024-05-03",
+    "online": "2024-04-18",
+    "venue": "Journal of Physics A: Mathematical and Theoretical 57 (2024) 185002",
+    "journal": "Journal of Physics A: Mathematical and Theoretical",
+    "volume": "57",
+    "issue": "18",
+    "pages": "185002",
+    "doi": "10.1088/1751-8121/ad38ec",
+    "type": "journal-article",
+    "qmro": "https://qmro.qmul.ac.uk/handle/123456789/95859",
+    "arxiv": "2401.12201"
+  },
+  {
+    "title": "Universality class of the special adsorption point of two-dimensional lattice polymers",
+    "authors": [
+      "N. T. Rodrigues",
+      "T. J. Oliveira",
+      "T. Prellberg"
+    ],
+    "year": 2023,
+    "date": "2023-08-30",
+    "online": "2023-08-30",
+    "venue": "Physical Review E 108 (2023) 024146",
+    "journal": "Physical Review E",
+    "volume": "108",
+    "issue": "2",
+    "pages": "024146",
+    "doi": "10.1103/physreve.108.024146",
+    "type": "journal-article",
+    "qmro": "https://qmro.qmul.ac.uk/handle/123456789/96101",
+    "arxiv": "2305.09803"
+  },
+  {
+    "title": "Skew Schur function representation of directed paths in a slit",
+    "authors": [
+      "A. Khalid",
+      "T. Prellberg"
+    ],
+    "year": 2021,
+    "venue": "Journal of Combinatorics 12 (2021) 571–588",
+    "journal": "Journal of Combinatorics",
+    "volume": "12",
+    "issue": "4",
+    "pages": "571–588",
+    "doi": "10.4310/joc.2021.v12.n4.a3",
+    "legacy": 118,
+    "type": "journal-article",
+    "qmro": "https://qmro.qmul.ac.uk/handle/123456789/89998",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub118pre.pdf",
+    "arxiv": "1907.09842"
+  },
+  {
+    "title": "Multicritical scaling in a lattice model of vesicles",
+    "authors": [
+      "N. Haug",
+      "T. Prellberg"
+    ],
+    "year": 2020,
+    "date": "2020-07-03",
+    "online": "2020-06-09",
+    "venue": "Journal of Physics A: Mathematical and Theoretical 53 (2020) 265003",
+    "journal": "Journal of Physics A: Mathematical and Theoretical",
+    "volume": "53",
+    "issue": "26",
+    "pages": "265003",
+    "doi": "10.1088/1751-8121/ab9276",
+    "legacy": 112,
+    "type": "journal-article",
+    "qmro": "https://qmro.qmul.ac.uk/handle/123456789/64443",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub112.pdf",
+    "arxiv": "1807.10043"
+  },
+  {
+    "title": "Adsorption of two-dimensional polymers with two- and three-body self-interactions",
+    "authors": [
+      "N. T. Rodrigues",
+      "T. J. Oliveira",
+      "T. Prellberg",
+      "A. L. Owczarek"
+    ],
+    "year": 2019,
+    "date": "2019-12-27",
+    "online": "2019-12-27",
+    "venue": "Physical Review E 100 (2019) 062504",
+    "journal": "Physical Review E",
+    "volume": "100",
+    "issue": "6",
+    "pages": "062504",
+    "doi": "10.1103/physreve.100.062504",
+    "legacy": 119,
+    "type": "journal-article",
+    "qmro": "https://qmro.qmul.ac.uk/handle/123456789/62013",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub119.pdf",
+    "arxiv": "1911.00876"
+  },
+  {
+    "title": "Adsorption of interacting self-avoiding trails in two dimensions",
+    "authors": [
+      "N. T. Rodrigues",
+      "T. Prellberg",
+      "A. L. Owczarek"
+    ],
+    "year": 2019,
+    "date": "2019-08-15",
+    "online": "2019-08-15",
+    "venue": "Physical Review E 100 (2019) 022121",
+    "journal": "Physical Review E",
+    "volume": "100",
+    "issue": "2",
+    "pages": "022121",
+    "doi": "10.1103/physreve.100.022121",
+    "legacy": 116,
+    "type": "journal-article",
+    "qmro": "https://qmro.qmul.ac.uk/handle/123456789/57921",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub116.pdf",
+    "arxiv": "1904.11922"
+  },
+  {
+    "title": "Enumerating path diagrams in connection with q-tangent and q-secant numbers",
+    "authors": [
+      "A. Khalid",
+      "T. Prellberg"
+    ],
+    "year": 2019,
+    "venue": "arXiv preprint",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub117pre.pdf",
+    "legacy": 117,
+    "arxiv": "1907.04172",
+    "type": "preprint",
+    "date": "2019-07-09"
+  },
+  {
+    "title": "Phase transitions in solvent-dependent polymer adsorption in three dimensions",
+    "authors": [
+      "C. J. Bradly",
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2019,
+    "date": "2019-06-13",
+    "online": "2019-06-13",
+    "venue": "Physical Review E 99 (2019) 062113",
+    "journal": "Physical Review E",
+    "volume": "99",
+    "issue": "6",
+    "pages": "062113",
+    "doi": "10.1103/physreve.99.062113",
+    "legacy": 115,
+    "type": "journal-article",
+    "qmro": "https://qmro.qmul.ac.uk/handle/123456789/57920",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub115.pdf",
+    "arxiv": "1903.03235"
+  },
+  {
+    "title": "Exact solution of pulled, directed vesicles with sticky walls in two dimensions",
+    "authors": [
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2019,
+    "date": "2019-03-01",
+    "online": "2019-03-21",
+    "venue": "Journal of Mathematical Physics 60 (2019) 033301",
+    "journal": "Journal of Mathematical Physics",
+    "volume": "60",
+    "issue": "3",
+    "pages": "033301",
+    "doi": "10.1063/1.5083149",
+    "legacy": 114,
+    "type": "journal-article",
+    "qmro": "https://qmro.qmul.ac.uk/handle/123456789/56259",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub114.pdf",
+    "arxiv": "1811.11693"
+  },
+  {
+    "title": "Adsorption of neighbor-avoiding walks on the simple cubic lattice",
+    "authors": [
+      "C. J. Bradly",
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2018,
+    "date": "2018-12-27",
+    "online": "2018-12-27",
+    "venue": "Physical Review E 98 (2018) 062141",
+    "journal": "Physical Review E",
+    "volume": "98",
+    "issue": "6",
+    "pages": "062141",
+    "doi": "10.1103/physreve.98.062141",
+    "legacy": 113,
+    "type": "journal-article",
+    "qmro": "https://qmro.qmul.ac.uk/handle/123456789/55204",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub113.pdf",
+    "arxiv": "1810.10300"
+  },
+  {
+    "title": "Anomalous polymer collapse winding angle distributions",
+    "authors": [
+      "A. Narros",
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2018,
+    "date": "2018-03-16",
+    "online": "2018-02-15",
+    "venue": "Journal of Physics A: Mathematical and Theoretical 51 (2018) 114001",
+    "journal": "Journal of Physics A: Mathematical and Theoretical",
+    "volume": "51",
+    "issue": "11",
+    "pages": "114001",
+    "doi": "10.1088/1751-8121/aaabc8",
+    "legacy": 110,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub110.pdf",
+    "arxiv": "1711.10379"
+  },
+  {
+    "title": "Universality of crossover scaling for the adsorption transition of lattice polymers",
+    "authors": [
+      "C. J. Bradly",
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2018,
+    "date": "2018-02-16",
+    "online": "2018-02-16",
+    "venue": "Physical Review E 97 (2018) 022503",
+    "journal": "Physical Review E",
+    "volume": "97",
+    "issue": "2",
+    "pages": "022503",
+    "doi": "10.1103/physreve.97.022503",
+    "legacy": 111,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub111.pdf",
+    "arxiv": "1712.06256"
+  },
+  {
+    "title": "Solution of semi-flexible self-avoiding trails on a Husimi lattice built with squares",
+    "authors": [
+      "T. J. Oliveira",
+      "W. G. Dantas",
+      "T. Prellberg",
+      "J. F. Stilck"
+    ],
+    "year": 2018,
+    "date": "2018-02-02",
+    "online": "2017-12-28",
+    "venue": "Journal of Physics A: Mathematical and Theoretical 51 (2018) 054001",
+    "journal": "Journal of Physics A: Mathematical and Theoretical",
+    "volume": "51",
+    "issue": "5",
+    "pages": "054001",
+    "doi": "10.1088/1751-8121/aa9e0b",
+    "legacy": 109,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub109.pdf",
+    "arxiv": "1709.10449"
+  },
+  {
+    "title": "Phase diagram of twist storing lattice polymers in variable solvent quality",
+    "authors": [
+      "E. Dagrosa",
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2017,
+    "date": "2017-10-01",
+    "online": "2017-10-26",
+    "venue": "Journal of Statistical Mechanics: Theory and Experiment (2017) 103204",
+    "journal": "Journal of Statistical Mechanics: Theory and Experiment",
+    "volume": "2017",
+    "issue": "10",
+    "pages": "103204",
+    "doi": "10.1088/1742-5468/aa8c2d",
+    "legacy": 103,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub103.pdf",
+    "arxiv": "1510.07960"
+  },
+  {
+    "title": "Writhe induced phase transition in unknotted self-avoiding polygons",
+    "authors": [
+      "E. Dagrosa",
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2017,
+    "date": "2017-09-01",
+    "online": "2017-09-21",
+    "venue": "Journal of Statistical Mechanics: Theory and Experiment (2017) 093206",
+    "journal": "Journal of Statistical Mechanics: Theory and Experiment",
+    "volume": "2017",
+    "issue": "9",
+    "pages": "093206",
+    "doi": "10.1088/1742-5468/aa85b9",
+    "legacy": 104,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub104.pdf",
+    "arxiv": "1510.07558"
+  },
+  {
+    "title": "Area-width scaling in generalised Motzkin paths",
+    "authors": [
+      "N. Haug",
+      "T. Prellberg",
+      "G. Siudem"
+    ],
+    "year": 2017,
+    "date": "2017-09",
+    "venue": "Physica A: Statistical Mechanics and its Applications 482 (2017) 611–620",
+    "journal": "Physica A: Statistical Mechanics and its Applications",
+    "volume": "482",
+    "pages": "611–620",
+    "doi": "10.1016/j.physa.2017.04.151",
+    "legacy": 106,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub106.pdf",
+    "arxiv": "1605.09643"
+  },
+  {
+    "title": "Self-attracting polymers in two dimensions with three low-temperature phases",
+    "authors": [
+      "A. Bedini",
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2017,
+    "date": "2017-03-03",
+    "online": "2017-01-30",
+    "venue": "Journal of Physics A: Mathematical and Theoretical 50 (2017) 095003",
+    "journal": "Journal of Physics A: Mathematical and Theoretical",
+    "volume": "50",
+    "issue": "9",
+    "pages": "095003",
+    "doi": "10.1088/1751-8121/aa57a6",
+    "legacy": 99,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub099.pdf",
+    "arxiv": "1510.06686"
+  },
+  {
+    "title": "Higher-Order Airy Scaling in Deformed Dyck Paths",
+    "authors": [
+      "N. Haug",
+      "A. Olde Daalhuis",
+      "T. Prellberg"
+    ],
+    "year": 2017,
+    "date": "2017-03",
+    "online": "2017-01-03",
+    "venue": "Journal of Statistical Physics 166 (2017) 1193–1208",
+    "journal": "Journal of Statistical Physics",
+    "volume": "166",
+    "issue": "5",
+    "pages": "1193–1208",
+    "doi": "10.1007/s10955-016-1708-4",
+    "legacy": 107,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub107.pdf",
+    "arxiv": "1606.06983"
+  },
+  {
+    "title": "Grand-canonical solution of semiflexible self-avoiding trails on the Bethe lattice",
+    "authors": [
+      "W. G. Dantas",
+      "T. J. Oliveira",
+      "J. F. Stilck",
+      "T. Prellberg"
+    ],
+    "year": 2017,
+    "date": "2017-02-24",
+    "online": "2017-02-24",
+    "venue": "Physical Review E 95 (2017) 022132",
+    "journal": "Physical Review E",
+    "volume": "95",
+    "issue": "2",
+    "pages": "022132",
+    "doi": "10.1103/physreve.95.022132",
+    "legacy": 108,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub108.pdf",
+    "arxiv": "1612.07270"
+  },
+  {
+    "title": "The role of three-body interactions in two-dimensional polymer collapse*",
+    "authors": [
+      "A. Bedini",
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2016,
+    "date": "2016-05-27",
+    "online": "2016-04-20",
+    "venue": "Journal of Physics A: Mathematical and Theoretical 49 (2016) 214001",
+    "journal": "Journal of Physics A: Mathematical and Theoretical",
+    "volume": "49",
+    "issue": "21",
+    "pages": "214001",
+    "doi": "10.1088/1751-8113/49/21/214001",
+    "legacy": 102,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub102pre.pdf",
+    "arxiv": "1510.06891"
+  },
+  {
+    "title": "Forces and pressures in adsorbing partially directed walks",
+    "authors": [
+      "E. J. Janse van Rensburg",
+      "T. Prellberg"
+    ],
+    "year": 2016,
+    "date": "2016-05-20",
+    "online": "2016-04-18",
+    "venue": "Journal of Physics A: Mathematical and Theoretical 49 (2016) 205001",
+    "journal": "Journal of Physics A: Mathematical and Theoretical",
+    "volume": "49",
+    "issue": "20",
+    "pages": "205001",
+    "doi": "10.1088/1751-8113/49/20/205001",
+    "legacy": 101,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub101pre.pdf",
+    "arxiv": "1509.07165"
+  },
+  {
+    "title": "Winding angle distributions for two-dimensional collapsing polymers",
+    "authors": [
+      "A. Narros",
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2016,
+    "date": "2016-01",
+    "online": "2016-02-10",
+    "venue": "Journal of Physics: Conference Series 686 (2016) 012007",
+    "journal": "Journal of Physics: Conference Series",
+    "volume": "686",
+    "pages": "012007",
+    "doi": "10.1088/1742-6596/686/1/012007",
+    "legacy": 105,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub105.pdf",
+    "arxiv": "1510.08287"
+  },
+  {
+    "title": "A semi-flexible attracting-segment model of three-dimensional polymer collapse",
+    "authors": [
+      "J. Krawczyk",
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2015,
+    "date": "2015-08",
+    "venue": "Physica A: Statistical Mechanics and its Applications 431 (2015) 74–83",
+    "journal": "Physica A: Statistical Mechanics and its Applications",
+    "volume": "431",
+    "pages": "74–83",
+    "doi": "10.1016/j.physa.2015.03.003",
+    "legacy": 98,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub098.pdf",
+    "arxiv": "1411.7352"
+  },
+  {
+    "title": "Uniform asymptotics of area-weighted Dyck paths",
+    "authors": [
+      "N. Haug",
+      "T. Prellberg"
+    ],
+    "year": 2015,
+    "date": "2015-04-01",
+    "online": "2015-04-13",
+    "venue": "Journal of Mathematical Physics 56 (2015) 043301",
+    "journal": "Journal of Mathematical Physics",
+    "volume": "56",
+    "issue": "4",
+    "pages": "043301",
+    "doi": "10.1063/1.4917052",
+    "legacy": 100,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub100.pdf",
+    "arxiv": "1412.5108"
+  },
+  {
+    "title": "On the Number of Walks in a Triangular Domain",
+    "authors": [
+      "P. R. G. Mortimer",
+      "T. Prellberg"
+    ],
+    "year": 2015,
+    "date": "2015-03-13",
+    "online": "2015-03-13",
+    "venue": "The Electronic Journal of Combinatorics 22 (2015) P1.64",
+    "journal": "The Electronic Journal of Combinatorics",
+    "volume": "22",
+    "issue": "1",
+    "pages": "P1.64",
+    "doi": "10.37236/4125",
+    "legacy": 97,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub097.pdf",
+    "arxiv": "1402.4448"
+  },
+  {
+    "title": "Writhe-induced knotting in a lattice polymer",
+    "authors": [
+      "E. Dagrosa",
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2015,
+    "date": "2015-02-13",
+    "online": "2015-01-21",
+    "venue": "Journal of Physics A: Mathematical and Theoretical 48 (2015) 065002",
+    "journal": "Journal of Physics A: Mathematical and Theoretical",
+    "volume": "48",
+    "issue": "6",
+    "pages": "065002",
+    "doi": "10.1088/1751-8113/48/6/065002",
+    "legacy": 96,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub096.pdf",
+    "arxiv": "1410.6012"
+  },
+  {
+    "title": "Pressure exerted by a vesicle on a surface",
+    "authors": [
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2014,
+    "date": "2014-05-30",
+    "online": "2014-05-07",
+    "venue": "Journal of Physics A: Mathematical and Theoretical 47 (2014) 215001",
+    "journal": "Journal of Physics A: Mathematical and Theoretical",
+    "volume": "47",
+    "issue": "21",
+    "pages": "215001",
+    "doi": "10.1088/1751-8113/47/21/215001",
+    "legacy": 95,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub095.pdf",
+    "arxiv": "1311.2174"
+  },
+  {
+    "title": "Lattice polymers with two competing collapse interactions",
+    "authors": [
+      "A. Bedini",
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2014,
+    "date": "2014-04-11",
+    "online": "2014-03-24",
+    "venue": "Journal of Physics A: Mathematical and Theoretical 47 (2014) 145002",
+    "journal": "Journal of Physics A: Mathematical and Theoretical",
+    "volume": "47",
+    "issue": "14",
+    "pages": "145002",
+    "doi": "10.1088/1751-8113/47/14/145002",
+    "legacy": 94,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub094.pdf",
+    "arxiv": "1311.1034"
+  },
+  {
+    "title": "A Bijection on Bilateral Dyck Paths",
+    "authors": [
+      "P. R. G. Mortimer",
+      "T. Prellberg"
+    ],
+    "year": 2014,
+    "venue": "Australasian Journal of Combinatorics 59 (2014) 72–80",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub087.pdf",
+    "legacy": 87,
+    "journal": "Australasian Journal of Combinatorics",
+    "type": "journal-article",
+    "volume": "59",
+    "pages": "72–80",
+    "arxiv": "1208.3061"
+  },
+  {
+    "title": "Numerical simulation of a lattice polymer model at its integrable point",
+    "authors": [
+      "A. Bedini",
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2013,
+    "date": "2013-07-05",
+    "online": "2013-06-07",
+    "venue": "Journal of Physics A: Mathematical and Theoretical 46 (2013) 265003",
+    "journal": "Journal of Physics A: Mathematical and Theoretical",
+    "volume": "46",
+    "issue": "26",
+    "pages": "265003",
+    "doi": "10.1088/1751-8113/46/26/265003",
+    "legacy": 93,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub093.pdf",
+    "arxiv": "1211.0252"
+  },
+  {
+    "title": "Semi-flexible interacting self-avoiding trails on the square lattice",
+    "authors": [
+      "A. Bedini",
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2013,
+    "date": "2013-04",
+    "venue": "Physica A: Statistical Mechanics and its Applications 392 (2013) 1602–1610",
+    "journal": "Physica A: Statistical Mechanics and its Applications",
+    "volume": "392",
+    "issue": "7",
+    "pages": "1602–1610",
+    "doi": "10.1016/j.physa.2012.12.019",
+    "legacy": 92,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub092.pdf",
+    "arxiv": "1210.7983"
+  },
+  {
+    "title": "Rare event sampling with stochastic growth algorithms",
+    "authors": [
+      "T. Prellberg"
+    ],
+    "year": 2013,
+    "date": "2013-03-25",
+    "online": "2013-03-25",
+    "venue": "EPJ Web of Conferences 44 (2013) 01001",
+    "journal": "EPJ Web of Conferences",
+    "volume": "44",
+    "pages": "01001",
+    "doi": "10.1051/epjconf/20134401001",
+    "legacy": 89,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub089.pdf",
+    "arxiv": "1209.2186"
+  },
+  {
+    "title": "The pressure exerted by adsorbing directed lattice paths and staircase polygons",
+    "authors": [
+      "E. J. Janse van Rensburg",
+      "T. Prellberg"
+    ],
+    "year": 2013,
+    "date": "2013-03-22",
+    "online": "2013-02-27",
+    "venue": "Journal of Physics A: Mathematical and Theoretical 46 (2013) 115202",
+    "journal": "Journal of Physics A: Mathematical and Theoretical",
+    "volume": "46",
+    "issue": "11",
+    "pages": "115202",
+    "doi": "10.1088/1751-8113/46/11/115202",
+    "legacy": 90,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub090.pdf",
+    "arxiv": "1210.2761"
+  },
+  {
+    "title": "Self-avoiding trails with nearest-neighbour interactions on the square lattice",
+    "authors": [
+      "A. Bedini",
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2013,
+    "date": "2013-03-01",
+    "online": "2013-02-08",
+    "venue": "Journal of Physics A: Mathematical and Theoretical 46 (2013) 085001",
+    "journal": "Journal of Physics A: Mathematical and Theoretical",
+    "volume": "46",
+    "issue": "8",
+    "pages": "085001",
+    "doi": "10.1088/1751-8113/46/8/085001",
+    "legacy": 88,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub088.pdf",
+    "arxiv": "1210.7092"
+  },
+  {
+    "title": "Weighting of topologically different interactions in a model of two-dimensional polymer collapse",
+    "authors": [
+      "A. Bedini",
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2013,
+    "date": "2013-01-30",
+    "online": "2013-01-30",
+    "venue": "Physical Review E 87 (2013) 012142",
+    "journal": "Physical Review E",
+    "volume": "87",
+    "issue": "1",
+    "pages": "012142",
+    "doi": "10.1103/physreve.87.012142",
+    "legacy": 91,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub091.pdf",
+    "arxiv": "1210.7196"
+  },
+  {
+    "title": "Exact power spectra of Brownian motion with solid friction",
+    "authors": [
+      "H. Touchette",
+      "T. Prellberg",
+      "W. Just"
+    ],
+    "year": 2012,
+    "date": "2012-10-05",
+    "online": "2012-09-13",
+    "venue": "Journal of Physics A: Mathematical and Theoretical 45 (2012) 395002",
+    "journal": "Journal of Physics A: Mathematical and Theoretical",
+    "volume": "45",
+    "issue": "39",
+    "pages": "395002",
+    "doi": "10.1088/1751-8113/45/39/395002",
+    "legacy": 85,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub085.pdf",
+    "arxiv": "1205.4115"
+  },
+  {
+    "title": "Exact solution of a model of a vesicle attached to a wall subject to mechanical deformation",
+    "authors": [
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2012,
+    "date": "2012-10-05",
+    "online": "2012-09-11",
+    "venue": "Journal of Physics A: Mathematical and Theoretical 45 (2012) 395001",
+    "journal": "Journal of Physics A: Mathematical and Theoretical",
+    "volume": "45",
+    "issue": "39",
+    "pages": "395001",
+    "doi": "10.1088/1751-8113/45/39/395001",
+    "legacy": 83,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub083.pdf",
+    "arxiv": "1111.3323"
+  },
+  {
+    "title": "The Combinatorics of the Leading Root of the Partial Theta Function",
+    "authors": [
+      "T. Prellberg"
+    ],
+    "year": 2012,
+    "venue": "arXiv preprint",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub086pre.pdf",
+    "legacy": 86,
+    "arxiv": "1210.0095",
+    "type": "preprint",
+    "date": "2012-09-29"
+  },
+  {
+    "title": "Anomalous critical behavior in the polymer collapse transition of three-dimensional lattice trails",
+    "authors": [
+      "A. Bedini",
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2012,
+    "date": "2012-07-20",
+    "online": "2012-07-20",
+    "venue": "Physical Review E 86 (2012) 011123",
+    "journal": "Physical Review E",
+    "volume": "86",
+    "issue": "1",
+    "pages": "011123",
+    "doi": "10.1103/physreve.86.011123",
+    "legacy": 82,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub082.pdf",
+    "arxiv": "1111.2710"
+  },
+  {
+    "title": "Decoding generalised hyperoctahedral groups and asymptotic analysis of correctible error patterns",
+    "authors": [
+      "R. F. Bailey",
+      "T. Prellberg"
+    ],
+    "year": 2012,
+    "date": "2012-04-25",
+    "online": "2012-04-25",
+    "venue": "Contributions to Discrete Mathematics 7 (2012) 1–14",
+    "journal": "Contributions to Discrete Mathematics",
+    "volume": "7",
+    "issue": "1",
+    "pages": "1–14",
+    "doi": "10.55016/ojs/cdm.v7i1.62080",
+    "legacy": 64,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub064.pdf",
+    "arxiv": "0807.0410"
+  },
+  {
+    "title": "From Rosenbluth Sampling to PERM – rare event sampling with stochastic growth algorithms",
+    "authors": [
+      "T. Prellberg"
+    ],
+    "year": 2012,
+    "venue": "Modern Computational Science 12, Fourth International Oldenburg Summer School (2012) 311–334",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub084pre.pdf",
+    "legacy": 84,
+    "type": "book-chapter",
+    "pages": "311–334",
+    "arxiv": "1205.3734",
+    "publisher": "BIS-Verlag der Carl von Ossietzky Universität Oldenburg",
+    "booktitle": "Modern Computational Science 12, Fourth International Oldenburg Summer School"
+  },
+  {
+    "title": "Enumeration of area-weighted Dyck paths with restricted height",
+    "authors": [
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2012,
+    "venue": "Australasian Journal of Combinatorics 54 (2012) 13–18",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub079.pdf",
+    "legacy": 79,
+    "journal": "Australasian Journal of Combinatorics",
+    "type": "journal-article",
+    "volume": "54",
+    "pages": "13–18",
+    "arxiv": "1004.1699"
+  },
+  {
+    "title": "An infinite family of adsorption models and restricted Łukasiewicz paths",
+    "authors": [
+      "R. Brak",
+      "G. K. Iliev",
+      "T. Prellberg"
+    ],
+    "year": 2011,
+    "date": "2011-11",
+    "online": "2011-09-09",
+    "venue": "Journal of Statistical Physics 145 (2011) 669–685",
+    "journal": "Journal of Statistical Physics",
+    "volume": "145",
+    "issue": "3",
+    "pages": "669–685",
+    "doi": "10.1007/s10955-011-0306-8",
+    "legacy": 81,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub081.pdf",
+    "arxiv": "1105.0306"
+  },
+  {
+    "title": "Counting the Number of Elements in the Mutation Classes of Ãₙ-Quivers",
+    "authors": [
+      "J. Bastian",
+      "T. Prellberg",
+      "M. Rubey",
+      "C. Stump"
+    ],
+    "year": 2011,
+    "date": "2011-04-29",
+    "online": "2011-04-29",
+    "venue": "The Electronic Journal of Combinatorics 18 (2011) P98",
+    "journal": "The Electronic Journal of Combinatorics",
+    "volume": "18",
+    "issue": "1",
+    "pages": "P98",
+    "doi": "10.37236/585",
+    "legacy": 77,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub077.pdf",
+    "arxiv": "0906.0487"
+  },
+  {
+    "title": "Forcing adsorption of a tethered polymer by pulling",
+    "authors": [
+      "J. Osborn",
+      "T. Prellberg"
+    ],
+    "year": 2010,
+    "date": "2010-09-29",
+    "online": "2010-09-29",
+    "venue": "Journal of Statistical Mechanics: Theory and Experiment (2010) P09018",
+    "journal": "Journal of Statistical Mechanics: Theory and Experiment",
+    "volume": "2010",
+    "issue": "09",
+    "pages": "P09018",
+    "doi": "10.1088/1742-5468/2010/09/p09018",
+    "legacy": 73,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub073.pdf",
+    "arxiv": "1007.3160"
+  },
+  {
+    "title": "Exact solution of the discrete (1+1)-dimensional RSOS model in a slit with field and wall interactions",
+    "authors": [
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2010,
+    "date": "2010-09-17",
+    "online": "2010-08-11",
+    "venue": "Journal of Physics A: Mathematical and Theoretical 43 (2010) 375004",
+    "journal": "Journal of Physics A: Mathematical and Theoretical",
+    "volume": "43",
+    "issue": "37",
+    "pages": "375004",
+    "doi": "10.1088/1751-8113/43/37/375004",
+    "legacy": 76,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub076.pdf",
+    "arxiv": "1004.1698"
+  },
+  {
+    "title": "Identification of a polymer growth process with an equilibrium multicritical collapse phase transition: The meeting point of swollen, collapsed, and crystalline polymers",
+    "authors": [
+      "J. Doukas",
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2010,
+    "date": "2010-09-01",
+    "online": "2010-09-01",
+    "venue": "Physical Review E 82 (2010) 031103",
+    "journal": "Physical Review E",
+    "volume": "82",
+    "issue": "3",
+    "pages": "031103",
+    "doi": "10.1103/physreve.82.031103",
+    "legacy": 78,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub078.pdf",
+    "arxiv": "1004.2201"
+  },
+  {
+    "title": "A simple model of a vesicle drop in a confined geometry",
+    "authors": [
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2010,
+    "date": "2010-08-12",
+    "online": "2010-08-12",
+    "venue": "Journal of Statistical Mechanics: Theory and Experiment (2010) P08015",
+    "journal": "Journal of Statistical Mechanics: Theory and Experiment",
+    "volume": "2010",
+    "issue": "08",
+    "pages": "P08015",
+    "doi": "10.1088/1742-5468/2010/08/p08015",
+    "legacy": 75,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub075.pdf",
+    "arxiv": "1004.1305"
+  },
+  {
+    "title": "A semi-flexible attracting segment model of two-dimensional polymer collapse",
+    "authors": [
+      "J. Krawczyk",
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2010,
+    "date": "2010-04",
+    "venue": "Physica A: Statistical Mechanics and its Applications 389 (2010) 1619–1624",
+    "journal": "Physica A: Statistical Mechanics and its Applications",
+    "volume": "389",
+    "issue": "8",
+    "pages": "1619–1624",
+    "doi": "10.1016/j.physa.2009.12.012",
+    "legacy": 70,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub070.pdf"
+  },
+  {
+    "title": "Asymptotics of the Farey Fraction Spin Chain Free Energy at the Critical Point",
+    "authors": [
+      "O. F. Bandtlow",
+      "J. Fiala",
+      "P. Kleban",
+      "T. Prellberg"
+    ],
+    "year": 2010,
+    "date": "2010-02",
+    "online": "2009-12-09",
+    "venue": "Journal of Statistical Physics 138 (2010) 447–464",
+    "journal": "Journal of Statistical Physics",
+    "volume": "138",
+    "issue": "1-3",
+    "pages": "447–464",
+    "doi": "10.1007/s10955-009-9900-4",
+    "legacy": 58,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub058.pdf",
+    "arxiv": "0909.2878"
+  },
+  {
+    "title": "Asymptotic enumeration of 2-covers and line graphs",
+    "authors": [
+      "P. J. Cameron",
+      "T. Prellberg",
+      "D. Stark"
+    ],
+    "year": 2010,
+    "date": "2010-01",
+    "venue": "Discrete Mathematics 310 (2010) 230–240",
+    "journal": "Discrete Mathematics",
+    "volume": "310",
+    "issue": "2",
+    "pages": "230–240",
+    "doi": "10.1016/j.disc.2008.09.008",
+    "legacy": 62,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub062.pdf",
+    "arxiv": "0707.0664"
+  },
+  {
+    "title": "Exact solution of the discrete (1+1)-dimensional RSOS model with field and surface interactions",
+    "authors": [
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2009,
+    "date": "2009-12-11",
+    "online": "2009-11-20",
+    "venue": "Journal of Physics A: Mathematical and Theoretical 42 (2009) 495003",
+    "journal": "Journal of Physics A: Mathematical and Theoretical",
+    "volume": "42",
+    "issue": "49",
+    "pages": "495003",
+    "doi": "10.1088/1751-8113/42/49/495003",
+    "legacy": 74,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub074.pdf",
+    "arxiv": "0907.3101"
+  },
+  {
+    "title": "A note on the distribution of the maximum of a set of Poisson random variables",
+    "authors": [
+      "K. M. Briggs",
+      "L. Song",
+      "T. Prellberg"
+    ],
+    "year": 2009,
+    "venue": "arXiv preprint",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub067pre.pdf",
+    "legacy": 67,
+    "arxiv": "0903.4373",
+    "type": "preprint",
+    "date": "2009-03-25"
+  },
+  {
+    "title": "A self-interacting partially directed walk subject to a force",
+    "authors": [
+      "R. Brak",
+      "P. Dyke",
+      "J. Lee",
+      "A. L. Owczarek",
+      "T. Prellberg",
+      "A. Rechnitzer",
+      "S. G. Whittington"
+    ],
+    "year": 2009,
+    "date": "2009-02-27",
+    "online": "2009-01-22",
+    "venue": "Journal of Physics A: Mathematical and Theoretical 42 (2009) 085001",
+    "journal": "Journal of Physics A: Mathematical and Theoretical",
+    "volume": "42",
+    "issue": "8",
+    "pages": "085001",
+    "doi": "10.1088/1751-8113/42/8/085001",
+    "legacy": 68,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub068.pdf",
+    "arxiv": "0811.1392"
+  },
+  {
+    "title": "Matrix Ansatz, lattice paths and rook placements",
+    "authors": [
+      "S. Corteel",
+      "M. Josuat-Vergès",
+      "T. Prellberg",
+      "M. Rubey"
+    ],
+    "year": 2009,
+    "date": "2009-01-01",
+    "online": "2009-01-01",
+    "venue": "Discrete Mathematics & Theoretical Computer Science Proceedings AK (2009) 313–324",
+    "journal": "Discrete Mathematics & Theoretical Computer Science Proceedings",
+    "volume": "AK",
+    "issue": "Proceedings",
+    "pages": "313–324",
+    "doi": "10.46298/dmtcs.2751",
+    "legacy": 72,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub072.pdf",
+    "arxiv": "0811.4606"
+  },
+  {
+    "title": "Semi-flexible hydrogen-bonded and non-hydrogen bonded lattice polymers",
+    "authors": [
+      "J. Krawczyk",
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2009,
+    "date": "2009-01",
+    "venue": "Physica A: Statistical Mechanics and its Applications 388 (2009) 104–112",
+    "journal": "Physica A: Statistical Mechanics and its Applications",
+    "volume": "388",
+    "issue": "2-3",
+    "pages": "104–112",
+    "doi": "10.1016/j.physa.2008.10.005",
+    "legacy": 69,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub069.pdf",
+    "arxiv": "0807.0888"
+  },
+  {
+    "title": "Scaling of the atmosphere of self-avoiding walks",
+    "authors": [
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2008,
+    "date": "2008-09-19",
+    "online": "2008-08-13",
+    "venue": "Journal of Physics A: Mathematical and Theoretical 41 (2008) 375004",
+    "journal": "Journal of Physics A: Mathematical and Theoretical",
+    "volume": "41",
+    "issue": "37",
+    "pages": "375004",
+    "doi": "10.1088/1751-8113/41/37/375004",
+    "legacy": 71,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub071.pdf",
+    "arxiv": "0806.1250"
+  },
+  {
+    "title": "Counting Defective Parking Functions",
+    "authors": [
+      "P. J. Cameron",
+      "D. Johannsen",
+      "T. Prellberg",
+      "P. Schweitzer"
+    ],
+    "year": 2008,
+    "date": "2008-07-14",
+    "online": "2008-07-14",
+    "venue": "The Electronic Journal of Combinatorics 15 (2008) R92",
+    "journal": "The Electronic Journal of Combinatorics",
+    "volume": "15",
+    "issue": "1",
+    "pages": "R92",
+    "doi": "10.37236/816",
+    "legacy": 66,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub066.pdf",
+    "arxiv": "0803.0302"
+  },
+  {
+    "authors": [
+      "J. Krawczyk",
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "title": "Polymers with self-attraction and stiffness: a generic phase structure",
+    "year": 2008,
+    "date": "2008-07-09",
+    "arxiv": "0807.1395",
+    "type": "preprint",
+    "venue": "arXiv preprint"
+  },
+  {
+    "title": "Partially directed paths in a wedge",
+    "authors": [
+      "E. J. Janse van Rensburg",
+      "T. Prellberg",
+      "A. Rechnitzer"
+    ],
+    "year": 2008,
+    "date": "2008-05",
+    "venue": "Journal of Combinatorial Theory, Series A 115 (2008) 623–650",
+    "journal": "Journal of Combinatorial Theory, Series A",
+    "volume": "115",
+    "issue": "4",
+    "pages": "623–650",
+    "doi": "10.1016/j.jcta.2007.08.003",
+    "legacy": 57,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub057.pdf",
+    "arxiv": "math/0609834"
+  },
+  {
+    "title": "Finite-size scaling functions for directed polymers confined between attracting walls",
+    "authors": [
+      "A. L. Owczarek",
+      "T. Prellberg",
+      "A. Rechnitzer"
+    ],
+    "year": 2008,
+    "date": "2008-01-25",
+    "online": "2008-01-04",
+    "venue": "Journal of Physics A: Mathematical and Theoretical 41 (2008) 035002",
+    "journal": "Journal of Physics A: Mathematical and Theoretical",
+    "volume": "41",
+    "issue": "3",
+    "pages": "035002",
+    "doi": "10.1088/1751-8113/41/3/035002",
+    "legacy": 55,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub055.pdf",
+    "arxiv": "0709.3208"
+  },
+  {
+    "title": "Exact solution of semi-flexible and super-flexible interacting partially directed walks",
+    "authors": [
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2007,
+    "date": "2007-11-27",
+    "online": "2007-11-27",
+    "venue": "Journal of Statistical Mechanics: Theory and Experiment (2007) P11010",
+    "journal": "Journal of Statistical Mechanics: Theory and Experiment",
+    "issue": "11",
+    "pages": "P11010",
+    "doi": "10.1088/1742-5468/2007/11/p11010",
+    "legacy": 65,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub065.pdf",
+    "arxiv": "0709.3178",
+    "volume": "2007"
+  },
+  {
+    "title": "Directed paths in a wedge",
+    "authors": [
+      "E. J. Janse van Rensburg",
+      "T. Prellberg",
+      "A. Rechnitzer"
+    ],
+    "year": 2007,
+    "date": "2007-11-23",
+    "online": "2007-11-06",
+    "venue": "Journal of Physics A: Mathematical and Theoretical 40 (2007) 14069–14084",
+    "journal": "Journal of Physics A: Mathematical and Theoretical",
+    "volume": "40",
+    "issue": "47",
+    "pages": "14069–14084",
+    "doi": "10.1088/1751-8113/40/47/003",
+    "legacy": 61,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub061.pdf",
+    "arxiv": "0706.4337"
+  },
+  {
+    "title": "Lattice model for parallel and orthogonal β sheets using hydrogenlike bonding",
+    "authors": [
+      "J. Krawczyk",
+      "A. L. Owczarek",
+      "T. Prellberg",
+      "A. Rechnitzer"
+    ],
+    "year": 2007,
+    "date": "2007-11-06",
+    "online": "2007-11-06",
+    "venue": "Physical Review E 76 (2007) 051904",
+    "journal": "Physical Review E",
+    "volume": "76",
+    "issue": "5",
+    "pages": "051904",
+    "doi": "10.1103/physreve.76.051904",
+    "legacy": 56,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub056.pdf",
+    "arxiv": "0706.1668"
+  },
+  {
+    "title": "On the location of the surface-attached globule phase in collapsing polymers",
+    "authors": [
+      "A. L. Owczarek",
+      "A. Rechnitzer",
+      "J. Krawczyk",
+      "T. Prellberg"
+    ],
+    "year": 2007,
+    "date": "2007-11-02",
+    "online": "2007-10-16",
+    "venue": "Journal of Physics A: Mathematical and Theoretical 40 (2007) 13257–13267",
+    "journal": "Journal of Physics A: Mathematical and Theoretical",
+    "volume": "40",
+    "issue": "44",
+    "pages": "13257–13267",
+    "doi": "10.1088/1751-8113/40/44/007",
+    "legacy": 63,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub063.pdf",
+    "arxiv": "0707.3034"
+  },
+  {
+    "title": "The competition of hydrogen-like and isotropic interactions on polymer collapse",
+    "authors": [
+      "J. Krawczyk",
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2007,
+    "date": "2007-09-24",
+    "online": "2007-09-24",
+    "venue": "Journal of Statistical Mechanics: Theory and Experiment (2007) P09016",
+    "journal": "Journal of Statistical Mechanics: Theory and Experiment",
+    "issue": "09",
+    "pages": "P09016",
+    "doi": "10.1088/1742-5468/2007/09/p09016",
+    "legacy": 59,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub059.pdf",
+    "arxiv": "0706.2162",
+    "volume": "2007"
+  },
+  {
+    "title": "Collapse transition of self-avoiding trails on the square lattice",
+    "authors": [
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2007,
+    "date": "2007-01",
+    "venue": "Physica A: Statistical Mechanics and its Applications 373 (2007) 433–438",
+    "journal": "Physica A: Statistical Mechanics and its Applications",
+    "volume": "373",
+    "pages": "433–438",
+    "doi": "10.1016/j.physa.2006.06.012",
+    "legacy": 54,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub054.pdf",
+    "arxiv": "cond-mat/0603405"
+  },
+  {
+    "title": "Partially directed paths in a symmetric wedge",
+    "authors": [
+      "E. J. Janse van Rensburg",
+      "T. Prellberg",
+      "A. Rechnitzer"
+    ],
+    "year": 2007,
+    "venue": "Proceedings of the 19th International Conference on Formal Power Series and Algebraic Combinatorics (2007)",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub060.pdf",
+    "legacy": 60,
+    "type": "proceedings-article"
+  },
+  {
+    "title": "Asymptotics for Incidence Matrix Classes",
+    "authors": [
+      "P. J. Cameron",
+      "T. Prellberg",
+      "D. Stark"
+    ],
+    "year": 2006,
+    "date": "2006-10-12",
+    "online": "2006-10-12",
+    "venue": "The Electronic Journal of Combinatorics 13 (2006) R85",
+    "journal": "The Electronic Journal of Combinatorics",
+    "volume": "13",
+    "issue": "1",
+    "pages": "R85",
+    "doi": "10.37236/1111",
+    "legacy": 51,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub051.pdf",
+    "arxiv": "math/0510155"
+  },
+  {
+    "title": "Self-Avoiding Random Walk with Multiple Site Weightings and Restrictions",
+    "authors": [
+      "J. Krawczyk",
+      "T. Prellberg",
+      "A. L. Owczarek",
+      "A. Rechnitzer"
+    ],
+    "year": 2006,
+    "date": "2006-06-22",
+    "online": "2006-06-22",
+    "venue": "Physical Review Letters 96 (2006) 240603",
+    "journal": "Physical Review Letters",
+    "volume": "96",
+    "issue": "24",
+    "pages": "240603",
+    "doi": "10.1103/physrevlett.96.240603",
+    "legacy": 53,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub053.pdf",
+    "arxiv": "cond-mat/0603459"
+  },
+  {
+    "title": "Asymptotic enumeration of incidence matrices",
+    "authors": [
+      "P. J. Cameron",
+      "T. Prellberg",
+      "D. Stark"
+    ],
+    "year": 2006,
+    "date": "2006-06-01",
+    "online": "2006-06-14",
+    "venue": "Journal of Physics: Conference Series 42 (2006) 59–70",
+    "journal": "Journal of Physics: Conference Series",
+    "volume": "42",
+    "pages": "59–70",
+    "doi": "10.1088/1742-6596/42/1/007",
+    "legacy": 52,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub052.pdf",
+    "arxiv": "math/0511008"
+  },
+  {
+    "title": "Cluster Approximation for the Farey Fraction Spin Chain",
+    "authors": [
+      "T. Prellberg",
+      "J. Fiala",
+      "P. Kleban"
+    ],
+    "year": 2006,
+    "date": "2006-04",
+    "online": "2006-04-21",
+    "venue": "Journal of Statistical Physics 123 (2006) 455–471",
+    "journal": "Journal of Statistical Physics",
+    "volume": "123",
+    "issue": "2",
+    "pages": "455–471",
+    "doi": "10.1007/s10955-006-9034-x",
+    "legacy": 46,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub046.pdf",
+    "arxiv": "cond-mat/0507662"
+  },
+  {
+    "title": "Polymer Simulations with a Flat Histogram Stochastic Growth Algorithm",
+    "authors": [
+      "T. Prellberg",
+      "J. Krawczyk",
+      "A. Rechnitzer"
+    ],
+    "year": 2006,
+    "venue": "Computer Simulation Studies in Condensed-Matter Physics XVII (2006) 122–135",
+    "journal": "Computer Simulation Studies in Condensed-Matter Physics XVII",
+    "pages": "122–135",
+    "doi": "10.1007/3-540-26565-1_14",
+    "legacy": 47,
+    "type": "book-chapter",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub047pre.pdf",
+    "arxiv": "cond-mat/0402549",
+    "publisher": "Springer"
+  },
+  {
+    "title": "Layering transitions for adsorbing polymers in poor solvents",
+    "authors": [
+      "J. Krawczyk",
+      "A. L. Owczarek",
+      "T. Prellberg",
+      "A. Rechnitzer"
+    ],
+    "year": 2005,
+    "date": "2005-06-15",
+    "online": "2005-05-18",
+    "venue": "Europhysics Letters 70 (2005) 726–732",
+    "journal": "Europhysics Letters",
+    "volume": "70",
+    "issue": "6",
+    "pages": "726–732",
+    "doi": "10.1209/epl/i2004-10524-7",
+    "legacy": 49,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub049.pdf",
+    "arxiv": "cond-mat/0408310"
+  },
+  {
+    "title": "Pulling absorbing and collapsing polymers from a surface",
+    "authors": [
+      "J. Krawczyk",
+      "A. L. Owczarek",
+      "T. Prellberg",
+      "A. Rechnitzer"
+    ],
+    "year": 2005,
+    "date": "2005-05-23",
+    "online": "2005-05-23",
+    "venue": "Journal of Statistical Mechanics: Theory and Experiment (2005) P05008",
+    "journal": "Journal of Statistical Mechanics: Theory and Experiment",
+    "volume": "2005",
+    "issue": "05",
+    "pages": "P05008",
+    "doi": "10.1088/1742-5468/2005/05/p05008",
+    "legacy": 50,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub050.pdf",
+    "arxiv": "cond-mat/0410189"
+  },
+  {
+    "title": "Stretching of a chain polymer adsorbed at a surface",
+    "authors": [
+      "J. Krawczyk",
+      "T. Prellberg",
+      "A. L. Owczarek",
+      "A. Rechnitzer"
+    ],
+    "year": 2004,
+    "date": "2004-10-15",
+    "online": "2004-10-15",
+    "venue": "Journal of Statistical Mechanics: Theory and Experiment (2004) P10004",
+    "journal": "Journal of Statistical Mechanics: Theory and Experiment",
+    "volume": "2004",
+    "issue": "10",
+    "pages": "P10004",
+    "doi": "10.1088/1742-5468/2004/10/p10004",
+    "legacy": 48,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub048.pdf",
+    "arxiv": "cond-mat/0407611"
+  },
+  {
+    "title": "Flat Histogram Version of the Pruned and Enriched Rosenbluth Method",
+    "authors": [
+      "T. Prellberg",
+      "J. Krawczyk"
+    ],
+    "year": 2004,
+    "date": "2004-03-26",
+    "online": "2004-03-26",
+    "venue": "Physical Review Letters 92 (2004) 120602",
+    "journal": "Physical Review Letters",
+    "volume": "92",
+    "issue": "12",
+    "pages": "120602",
+    "doi": "10.1103/physrevlett.92.120602",
+    "legacy": 45,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub045.pdf",
+    "arxiv": "cond-mat/0312253"
+  },
+  {
+    "title": "Polymer Collapse in High Dimensions: Monte Carlo Simulation of Lattice Models",
+    "authors": [
+      "T. Prellberg",
+      "A. L. Owczarek"
+    ],
+    "year": 2004,
+    "venue": "Computer Simulation Studies in Condensed-Matter Physics XVI (2004) 147–151",
+    "journal": "Computer Simulation Studies in Condensed-Matter Physics XVI",
+    "pages": "147–151",
+    "doi": "10.1007/978-3-642-59293-5_21",
+    "legacy": 44,
+    "type": "book-chapter",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub044pre.pdf",
+    "publisher": "Springer"
+  },
+  {
+    "title": "Proof of a monotonicity conjecture",
+    "authors": [
+      "T. Prellberg",
+      "D. Stanton"
+    ],
+    "year": 2003,
+    "date": "2003-08",
+    "venue": "Journal of Combinatorial Theory, Series A 103 (2003) 377–381",
+    "journal": "Journal of Combinatorial Theory, Series A",
+    "volume": "103",
+    "issue": "2",
+    "pages": "377–381",
+    "doi": "10.1016/s0097-3165(03)00056-6",
+    "legacy": 41,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub041.pdf"
+  },
+  {
+    "title": "Monte Carlo investigation of lattice models of polymer collapse in five dimensions",
+    "authors": [
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2003,
+    "date": "2003-06",
+    "online": "2011-11-21",
+    "venue": "International Journal of Modern Physics C 14 (2003) 621–633",
+    "journal": "International Journal of Modern Physics C",
+    "volume": "14",
+    "issue": "05",
+    "pages": "621–633",
+    "doi": "10.1142/s0129183103004802",
+    "legacy": 42,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub042.pdf",
+    "arxiv": "cond-mat/0210696"
+  },
+  {
+    "title": "Scaling near the θ point for isolated polymers in solution",
+    "authors": [
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2003,
+    "date": "2003-03-28",
+    "online": "2003-03-28",
+    "venue": "Physical Review E 67 (2003) 032801",
+    "journal": "Physical Review E",
+    "volume": "67",
+    "issue": "3",
+    "pages": "032801",
+    "doi": "10.1103/physreve.67.032801",
+    "legacy": 43,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub043.pdf"
+  },
+  {
+    "title": "Towards a complete determination of the spectrum of a transfer operator associated with intermittency",
+    "authors": [
+      "T. Prellberg"
+    ],
+    "year": 2003,
+    "date": "2003-03-14",
+    "online": "2003-02-26",
+    "venue": "Journal of Physics A: Mathematical and General 36 (2003) 2455–2461",
+    "journal": "Journal of Physics A: Mathematical and General",
+    "volume": "36",
+    "issue": "10",
+    "pages": "2455–2461",
+    "doi": "10.1088/0305-4470/36/10/306",
+    "legacy": 38,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub038.pdf",
+    "arxiv": "nlin/0108044"
+  },
+  {
+    "title": "Nonlinear contact mechanics based on ring-down experiments with quartz crystal resonators",
+    "authors": [
+      "S. Berg",
+      "T. Prellberg",
+      "D. Johannsmann"
+    ],
+    "year": 2003,
+    "date": "2003-01-01",
+    "venue": "Review of Scientific Instruments 74 (2003) 118–126",
+    "journal": "Review of Scientific Instruments",
+    "volume": "74",
+    "issue": "1",
+    "pages": "118–126",
+    "doi": "10.1063/1.1523647",
+    "legacy": 40,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub040.pdf"
+  },
+  {
+    "authors": [
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "title": "Comment on ‘Stretched polymers in a poor solvent’",
+    "year": 2002,
+    "date": "2002-11-19",
+    "arxiv": "cond-mat/0211402",
+    "type": "preprint",
+    "venue": "arXiv preprint"
+  },
+  {
+    "title": "Pseudo-first-order transition in interacting self-avoiding walks and trails",
+    "authors": [
+      "T. Prellberg",
+      "A. L. Owczarek"
+    ],
+    "year": 2002,
+    "date": "2002-08",
+    "venue": "Computer Physics Communications 147 (2002) 629–632",
+    "journal": "Computer Physics Communications",
+    "volume": "147",
+    "issue": "1-2",
+    "pages": "629–632",
+    "doi": "10.1016/s0010-4655(02)00352-1",
+    "legacy": 37,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub037.pdf",
+    "arxiv": "cond-mat/0108390"
+  },
+  {
+    "title": "Scaling of self-avoiding walks and self-avoiding trails in three dimensions",
+    "authors": [
+      "T. Prellberg"
+    ],
+    "year": 2001,
+    "date": "2001-11-02",
+    "online": "2001-10-19",
+    "venue": "Journal of Physics A: Mathematical and General 34 (2001) L599–L602",
+    "journal": "Journal of Physics A: Mathematical and General",
+    "volume": "34",
+    "issue": "43",
+    "pages": "L599–L602",
+    "doi": "10.1088/0305-4470/34/43/102",
+    "legacy": 39,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub039.pdf",
+    "arxiv": "cond-mat/0108538"
+  },
+  {
+    "title": "Four-dimensional polymer collapse II: interacting self-avoiding trails",
+    "authors": [
+      "T. Prellberg",
+      "A. L. Owczarek"
+    ],
+    "year": 2001,
+    "date": "2001-08",
+    "venue": "Physica A: Statistical Mechanics and its Applications 297 (2001) 275–290",
+    "journal": "Physica A: Statistical Mechanics and its Applications",
+    "volume": "297",
+    "issue": "3-4",
+    "pages": "275–290",
+    "doi": "10.1016/s0378-4371(01)00241-2",
+    "legacy": 36,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub036.pdf",
+    "arxiv": "cond-mat/0104134"
+  },
+  {
+    "title": "Scaling of self-avoiding walks in high dimensions",
+    "authors": [
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2001,
+    "date": "2001-07-27",
+    "online": "2001-07-16",
+    "venue": "Journal of Physics A: Mathematical and General 34 (2001) 5773–5780",
+    "journal": "Journal of Physics A: Mathematical and General",
+    "volume": "34",
+    "issue": "29",
+    "pages": "5773–5780",
+    "doi": "10.1088/0305-4470/34/29/303",
+    "legacy": 35,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub035.pdf",
+    "arxiv": "cond-mat/0104135"
+  },
+  {
+    "title": "On the Asymptotics of Takeuchi Numbers",
+    "authors": [
+      "T. Prellberg"
+    ],
+    "year": 2001,
+    "venue": "Symbolic Computation, Number Theory, Special Functions, Physics and Combinatorics (2001) 231–242",
+    "journal": "Symbolic Computation, Number Theory, Special Functions, Physics and Combinatorics",
+    "pages": "231–242",
+    "doi": "10.1007/978-1-4613-0257-5_14",
+    "legacy": 34,
+    "type": "book-chapter",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub034.pdf",
+    "arxiv": "math/0005008",
+    "publisher": "Kluwer Academic Publishers"
+  },
+  {
+    "title": "First-order scaling near a second-order phase transition: Tricritical polymer collapse",
+    "authors": [
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 2000,
+    "date": "2000-09-15",
+    "online": "2000-09-15",
+    "venue": "Europhysics Letters 51 (2000) 602–607",
+    "journal": "Europhysics Letters",
+    "volume": "51",
+    "issue": "6",
+    "pages": "602–607",
+    "doi": "10.1209/epl/i2000-00380-5",
+    "legacy": 32,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub032.pdf",
+    "arxiv": "cond-mat/9907433"
+  },
+  {
+    "title": "Four-dimensional polymer collapse: Pseudo-first-order transition in interacting self-avoiding walks",
+    "authors": [
+      "T. Prellberg",
+      "A. L. Owczarek"
+    ],
+    "year": 2000,
+    "date": "2000-09-01",
+    "online": "2000-09-01",
+    "venue": "Physical Review E 62 (2000) 3780–3789",
+    "journal": "Physical Review E",
+    "volume": "62",
+    "issue": "3",
+    "pages": "3780–3789",
+    "doi": "10.1103/physreve.62.3780",
+    "legacy": 31,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub031.pdf",
+    "arxiv": "cond-mat/9907434"
+  },
+  {
+    "title": "Viscoelastic Depinning of Driven Systems: Mean-Field Plastic Scallops",
+    "authors": [
+      "M. C. Marchetti",
+      "A. A. Middleton",
+      "T. Prellberg"
+    ],
+    "year": 2000,
+    "date": "2000-07-31",
+    "online": "2000-07-31",
+    "venue": "Physical Review Letters 85 (2000) 1104–1107",
+    "journal": "Physical Review Letters",
+    "volume": "85",
+    "issue": "5",
+    "pages": "1104–1107",
+    "doi": "10.1103/physrevlett.85.1104",
+    "legacy": 33,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub033.pdf",
+    "arxiv": "cond-mat/9912461"
+  },
+  {
+    "title": "On the Asymptotics of the Finite-Perimeter Partition Function of Two-Dimensional Lattice Vesicles",
+    "authors": [
+      "T. Prellberg",
+      "A. L. Owczarek"
+    ],
+    "year": 1999,
+    "date": "1999-04-01",
+    "venue": "Communications in Mathematical Physics 201 (1999) 493–505",
+    "journal": "Communications in Mathematical Physics",
+    "volume": "201",
+    "issue": "3",
+    "pages": "493–505",
+    "doi": "10.1007/s002200050565",
+    "legacy": 29,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub029.pdf",
+    "arxiv": "cond-mat/9809156"
+  },
+  {
+    "title": "Existence of four-dimensional polymer collapse I. Kinetic growth trails",
+    "authors": [
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 1998,
+    "date": "1998-11",
+    "venue": "Physica A: Statistical Mechanics and its Applications 260 (1998) 20–30",
+    "journal": "Physica A: Statistical Mechanics and its Applications",
+    "volume": "260",
+    "issue": "1-2",
+    "pages": "20–30",
+    "doi": "10.1016/s0378-4371(98)00286-6",
+    "legacy": 30,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub030.pdf"
+  },
+  {
+    "title": "Dynamics of a single particle in a horizontally shaken box",
+    "authors": [
+      "B. Drossel",
+      "T. Prellberg"
+    ],
+    "year": 1998,
+    "date": "1998-03",
+    "venue": "The European Physical Journal B 1 (1998) 533–543",
+    "journal": "The European Physical Journal B",
+    "volume": "1",
+    "issue": "4",
+    "pages": "533–543",
+    "doi": "10.1007/s100510050216",
+    "legacy": 27,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub027.pdf",
+    "arxiv": "chao-dyn/9709021"
+  },
+  {
+    "title": "Winding angles for two-dimensional polymers with orientation-dependent interactions",
+    "authors": [
+      "T. Prellberg",
+      "B. Drossel"
+    ],
+    "year": 1998,
+    "date": "1998-02-01",
+    "online": "1998-02-01",
+    "venue": "Physical Review E 57 (1998) 2045–2052",
+    "journal": "Physical Review E",
+    "volume": "57",
+    "issue": "2",
+    "pages": "2045–2052",
+    "doi": "10.1103/physreve.57.2045",
+    "legacy": 26,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub026.pdf",
+    "arxiv": "cond-mat/9704100"
+  },
+  {
+    "title": "Winding-angle distribution for two-dimensional polymers at the θ-point",
+    "authors": [
+      "T. Prellberg",
+      "B. Drossel"
+    ],
+    "year": 1998,
+    "date": "1998-01",
+    "venue": "Physica A: Statistical Mechanics and its Applications 249 (1998) 337–341",
+    "journal": "Physica A: Statistical Mechanics and its Applications",
+    "volume": "249",
+    "issue": "1-4",
+    "pages": "337–341",
+    "doi": "10.1016/s0378-4371(97)00487-1",
+    "legacy": 25,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub025.pdf"
+  },
+  {
+    "title": "Particle in a horizontally shaken box, period-doubling, chaos, and chattering",
+    "authors": [
+      "B. Drossel",
+      "T. Prellberg"
+    ],
+    "year": 1998,
+    "venue": "Traffic and Granular Flow (1998) 109–122",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub028.pdf",
+    "legacy": 28,
+    "type": "book-chapter",
+    "pages": "109–122",
+    "publisher": "Springer",
+    "booktitle": "Traffic and Granular Flow"
+  },
+  {
+    "title": "The statistical mechanics of vesicles",
+    "authors": [
+      "T. Prellberg"
+    ],
+    "year": 1997,
+    "date": "1997-10",
+    "venue": "Mathematical and Computer Modelling 26 (1997) 321",
+    "journal": "Mathematical and Computer Modelling",
+    "volume": "26",
+    "issue": "8-10",
+    "pages": "321",
+    "doi": "10.1016/s0895-7177(97)00217-3",
+    "legacy": 24,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub024.pdf"
+  },
+  {
+    "title": "Stacking models of vesicles and compact clusters",
+    "authors": [
+      "T. Prellberg",
+      "A. L. Owczarek"
+    ],
+    "year": 1995,
+    "date": "1995-08",
+    "venue": "Journal of Statistical Physics 80 (1995) 755–779",
+    "journal": "Journal of Statistical Physics",
+    "volume": "80",
+    "issue": "3-4",
+    "pages": "755–779",
+    "doi": "10.1007/bf02178553",
+    "legacy": 21,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub021.pdf"
+  },
+  {
+    "title": "The collapse point of interacting trails in two dimensions from kinetic growth simulations",
+    "authors": [
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 1995,
+    "date": "1995-06",
+    "venue": "Journal of Statistical Physics 79 (1995) 951–967",
+    "journal": "Journal of Statistical Physics",
+    "volume": "79",
+    "issue": "5-6",
+    "pages": "951–967",
+    "doi": "10.1007/bf02181210",
+    "legacy": 19,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub019.pdf"
+  },
+  {
+    "title": "Recent developments in the study of walks, polygons and the Ising model",
+    "authors": [
+      "A. J. Guttmann",
+      "A. L. Owczarek",
+      "D. Bennett-Wood",
+      "T. Prellberg"
+    ],
+    "year": 1995,
+    "date": "1995-04",
+    "venue": "Nuclear Physics B - Proceedings Supplements 42 (1995) 911–913",
+    "journal": "Nuclear Physics B - Proceedings Supplements",
+    "volume": "42",
+    "issue": "1-3",
+    "pages": "911–913",
+    "doi": "10.1016/0920-5632(95)00419-a",
+    "legacy": 23,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub023.pdf"
+  },
+  {
+    "title": "Uniform q-series asymptotics for staircase polygons",
+    "authors": [
+      "T. Prellberg"
+    ],
+    "year": 1995,
+    "date": "1995-03-07",
+    "online": "1999-01-01",
+    "venue": "Journal of Physics A: Mathematical and General 28 (1995) 1289–1304",
+    "journal": "Journal of Physics A: Mathematical and General",
+    "volume": "28",
+    "issue": "5",
+    "pages": "1289–1304",
+    "doi": "10.1088/0305-4470/28/5/016",
+    "legacy": 22,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub022.pdf"
+  },
+  {
+    "title": "Models of polymer collapse in three dimensions: Evidence from kinetic growth simulations",
+    "authors": [
+      "T. Prellberg",
+      "A. L. Owczarek"
+    ],
+    "year": 1995,
+    "date": "1995-03-01",
+    "online": "1995-03-01",
+    "venue": "Physical Review E 51 (1995) 2142–2149",
+    "journal": "Physical Review E",
+    "volume": "51",
+    "issue": "3",
+    "pages": "2142–2149",
+    "doi": "10.1103/physreve.51.2142",
+    "legacy": 20,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub020.pdf"
+  },
+  {
+    "title": "Critical exponents from nonlinear functional equations for partially directed cluster models",
+    "authors": [
+      "T. Prellberg",
+      "R. Brak"
+    ],
+    "year": 1995,
+    "date": "1995-02",
+    "venue": "Journal of Statistical Physics 78 (1995) 701–730",
+    "journal": "Journal of Statistical Physics",
+    "volume": "78",
+    "issue": "3-4",
+    "pages": "701–730",
+    "doi": "10.1007/bf02183685",
+    "legacy": 16,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub016.pdf"
+  },
+  {
+    "title": "Partially Convex Lattice Vesicles: Methods and Recent Results",
+    "authors": [
+      "T. Prellberg",
+      "A. L. Owczarek"
+    ],
+    "year": 1995,
+    "venue": "Confronting the Infinite (1995) 204–214",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub018.pdf",
+    "legacy": 18,
+    "type": "book-chapter",
+    "pages": "204–214",
+    "publisher": "World Scientific",
+    "booktitle": "Confronting the Infinite"
+  },
+  {
+    "title": "Universal distance ratios for interacting two-dimensional polymers",
+    "authors": [
+      "A. L. Owczarek",
+      "T. Prellberg",
+      "D. Bennett-Wood",
+      "A. J. Guttmann"
+    ],
+    "year": 1994,
+    "date": "1994-12-21",
+    "online": "1999-01-01",
+    "venue": "Journal of Physics A: Mathematical and General 27 (1994) L919–L925",
+    "journal": "Journal of Physics A: Mathematical and General",
+    "volume": "27",
+    "issue": "24",
+    "pages": "L919–L925",
+    "doi": "10.1088/0305-4470/27/24/003",
+    "legacy": 17,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub017.pdf"
+  },
+  {
+    "title": "Exact scaling behavior of partially convex vesicles",
+    "authors": [
+      "R. Brak",
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 1994,
+    "date": "1994-09",
+    "venue": "Journal of Statistical Physics 76 (1994) 1101–1128",
+    "journal": "Journal of Statistical Physics",
+    "volume": "76",
+    "issue": "5-6",
+    "pages": "1101–1128",
+    "doi": "10.1007/bf02187057",
+    "legacy": 15,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub015.pdf"
+  },
+  {
+    "title": "Crossover in smart kinetic growth walks",
+    "authors": [
+      "D. Bennett-Wood",
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 1994,
+    "date": "1994-05",
+    "venue": "Physica A: Statistical Mechanics and its Applications 206 (1994) 283–288",
+    "journal": "Physica A: Statistical Mechanics and its Applications",
+    "volume": "206",
+    "issue": "3-4",
+    "pages": "283–288",
+    "doi": "10.1016/0378-4371(94)90307-7",
+    "legacy": 14,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub014.pdf"
+  },
+  {
+    "title": "Interacting partially directed walks: A model of polymer collapse",
+    "authors": [
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 1994,
+    "date": "1994-04",
+    "venue": "Physica A: Statistical Mechanics and its Applications 205 (1994) 203–213",
+    "journal": "Physica A: Statistical Mechanics and its Applications",
+    "volume": "205",
+    "issue": "1-3",
+    "pages": "203–213",
+    "doi": "10.1016/0378-4371(94)90501-0",
+    "legacy": 12,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub012.pdf"
+  },
+  {
+    "title": "Manhattan lattice θ-point exponents from kinetic growth walks and exact results from the Nienhuis O(n) model",
+    "authors": [
+      "T. Prellberg",
+      "A. L. Owczarek"
+    ],
+    "year": 1994,
+    "date": "1994-03-21",
+    "online": "1999-01-01",
+    "venue": "Journal of Physics A: Mathematical and General 27 (1994) 1811–1826",
+    "journal": "Journal of Physics A: Mathematical and General",
+    "volume": "27",
+    "issue": "6",
+    "pages": "1811–1826",
+    "doi": "10.1088/0305-4470/27/6/009",
+    "legacy": 13,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub013.pdf"
+  },
+  {
+    "title": "Low-temperature 2D polymer partition function scaling: series analysis results",
+    "authors": [
+      "D. Bennett-Wood",
+      "R. Brak",
+      "A. J. Guttmann",
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 1994,
+    "date": "1994-01-21",
+    "online": "1999-01-01",
+    "venue": "Journal of Physics A: Mathematical and General 27 (1994) L1–L8",
+    "journal": "Journal of Physics A: Mathematical and General",
+    "volume": "27",
+    "issue": "2",
+    "pages": "L1–L8",
+    "doi": "10.1088/0305-4470/27/2/001",
+    "legacy": 11,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub011.pdf"
+  },
+  {
+    "title": "Reply to ‘Exact Scaling Form for the Collapsed 2D Polymer Phase’ by B. Duplantier",
+    "authors": [
+      "A. L. Owczarek",
+      "T. Prellberg",
+      "R. Brak"
+    ],
+    "year": 1993,
+    "date": "1993-12-20",
+    "online": "1993-12-20",
+    "venue": "Physical Review Letters 71 (1993) 4275",
+    "journal": "Physical Review Letters",
+    "volume": "71",
+    "issue": "25",
+    "pages": "4275",
+    "doi": "10.1103/physrevlett.71.4275",
+    "legacy": 10,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub010.pdf"
+  },
+  {
+    "title": "On the symmetry classes of planar self-avoiding walks",
+    "authors": [
+      "A. J. Guttmann",
+      "T. Prellberg",
+      "A. L. Owczarek"
+    ],
+    "year": 1993,
+    "date": "1993-12-07",
+    "online": "1999-01-01",
+    "venue": "Journal of Physics A: Mathematical and General 26 (1993) 6615–6623",
+    "journal": "Journal of Physics A: Mathematical and General",
+    "volume": "26",
+    "issue": "23",
+    "pages": "6615–6623",
+    "doi": "10.1088/0305-4470/26/23/012",
+    "legacy": 9,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub009.pdf"
+  },
+  {
+    "title": "Finite-length scaling of collapsing directed walks",
+    "authors": [
+      "T. Prellberg",
+      "A. L. Owczarek",
+      "R. Brak",
+      "A. J. Guttmann"
+    ],
+    "year": 1993,
+    "date": "1993-10-01",
+    "online": "1993-10-01",
+    "venue": "Physical Review E 48 (1993) 2386–2396",
+    "journal": "Physical Review E",
+    "volume": "48",
+    "issue": "4",
+    "pages": "2386–2396",
+    "doi": "10.1103/physreve.48.2386",
+    "legacy": 8,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub008.pdf"
+  },
+  {
+    "title": "A scaling theory of the collapse transition in geometric cluster models of polymers and vesicles",
+    "authors": [
+      "R. Brak",
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 1993,
+    "date": "1993-09-21",
+    "online": "1999-01-01",
+    "venue": "Journal of Physics A: Mathematical and General 26 (1993) 4565–4579",
+    "journal": "Journal of Physics A: Mathematical and General",
+    "volume": "26",
+    "issue": "18",
+    "pages": "4565–4579",
+    "doi": "10.1088/0305-4470/26/18/022",
+    "legacy": 7,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub007.pdf"
+  },
+  {
+    "title": "The tricritical behavior of self-interacting partially directed walks",
+    "authors": [
+      "A. L. Owczarek",
+      "T. Prellberg",
+      "R. Brak"
+    ],
+    "year": 1993,
+    "date": "1993-08",
+    "venue": "Journal of Statistical Physics 72 (1993) 737–772",
+    "journal": "Journal of Statistical Physics",
+    "volume": "72",
+    "issue": "3-4",
+    "pages": "737–772",
+    "doi": "10.1007/bf01048031",
+    "legacy": 6,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub006.pdf"
+  },
+  {
+    "title": "Staircase polygons, elliptic integrals, Heun functions, and lattice Green functions",
+    "authors": [
+      "A. J. Guttmann",
+      "T. Prellberg"
+    ],
+    "year": 1993,
+    "date": "1993-04-01",
+    "online": "1993-04-01",
+    "venue": "Physical Review E 47 (1993) R2233–R2236",
+    "journal": "Physical Review E",
+    "volume": "47",
+    "issue": "4",
+    "pages": "R2233–R2236",
+    "doi": "10.1103/physreve.47.r2233",
+    "legacy": 4,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub004.pdf"
+  },
+  {
+    "title": "Exact solution of the discrete (1+1)-dimensional SOS model with field and surface interactions",
+    "authors": [
+      "A. L. Owczarek",
+      "T. Prellberg"
+    ],
+    "year": 1993,
+    "date": "1993-03",
+    "venue": "Journal of Statistical Physics 70 (1993) 1175–1194",
+    "journal": "Journal of Statistical Physics",
+    "volume": "70",
+    "issue": "5-6",
+    "pages": "1175–1194",
+    "doi": "10.1007/bf01049427",
+    "legacy": 3,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub003.pdf"
+  },
+  {
+    "title": "New scaling form for the collapsed polymer phase",
+    "authors": [
+      "A. L. Owczarek",
+      "T. Prellberg",
+      "R. Brak"
+    ],
+    "year": 1993,
+    "date": "1993-02-15",
+    "online": "1993-02-15",
+    "venue": "Physical Review Letters 70 (1993) 951–953",
+    "journal": "Physical Review Letters",
+    "volume": "70",
+    "issue": "7",
+    "pages": "951–953",
+    "doi": "10.1103/physrevlett.70.951",
+    "legacy": 5,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub005.pdf"
+  },
+  {
+    "title": "Maps of intervals with indifferent fixed points: Thermodynamic formalism and phase transitions",
+    "authors": [
+      "T. Prellberg",
+      "J. Slawny"
+    ],
+    "year": 1992,
+    "date": "1992-01",
+    "venue": "Journal of Statistical Physics 66 (1992) 503–514",
+    "journal": "Journal of Statistical Physics",
+    "volume": "66",
+    "issue": "1-2",
+    "pages": "503–514",
+    "doi": "10.1007/bf01060077",
+    "legacy": 2,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub002.pdf"
+  },
+  {
+    "title": "No-three-in-line for seventeen and nineteen",
+    "authors": [
+      "H. Harborth",
+      "P. Oertel",
+      "T. Prellberg"
+    ],
+    "year": 1989,
+    "venue": "Discrete Mathematics 73 (1988/89) 89–90",
+    "journal": "Discrete Mathematics",
+    "volume": "73",
+    "issue": "1-2",
+    "pages": "89–90",
+    "doi": "10.1016/0012-365x(88)90135-5",
+    "legacy": 1,
+    "type": "journal-article",
+    "pdf": "https://webspace.maths.qmul.ac.uk/t.prellberg/papers/pub001.pdf"
+  }
+]
