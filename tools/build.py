@@ -235,9 +235,14 @@ def people(pubs):
        [('Project descriptions',source+'cs--prof-thomas-prellberg/'),('Applications and funding',source+'complex-systems-phd-projects/')])
     old='https://webspace.maths.qmul.ac.uk/t.prellberg/'
     students=[('Tom Roberts','Stochastic sampling techniques for lattice animals','https://qmro.qmul.ac.uk/xmlui/handle/123456789/121838'),('Anum Khalid','Generalised directed lattice paths in a strip',old+'khalid.pdf'),('Nils Haug','Scaling in lattice models of vesicles and polymers',old+'haug.pdf'),('Paul Mortimer','Lattice path enumeration on restricted domains',old+'mortimer.pdf')]
-    body+=f'''<section class="entry"><h2>Doctoral students</h2><div><p>{link('https://www.qmul.ac.uk/maths/profiles/scriveng.html','George Scriven')} works on quantum Monte Carlo methods for protein folding.</p><h3>Selected past theses</h3><ul class="students">'''+''.join(f'<li><strong>{s}</strong>{link(u,t,"","out")}</li>' for s,t,u in students)+'</ul></div></section>'
-    body+=entry('Undergraduate research','In the summer of 2025, Pranav Ramanathan began working on the no-three-in-line problem as a STRIDE intern at Queen Mary. The project led to a paper comparing classical optimisation, transformers and reinforcement learning.',
-       [('Pranav’s project',article),('The joint paper',puburl('2512.11469'))])
+    body+='<section class="entry"><h2>Selected doctoral theses</h2><div><ul class="students">'+''.join(f'<li><strong>{s}</strong>{link(u,t,"","out")}</li>' for s,t,u in students)+'</ul></div></section>'
+    internships='https://www.seresearch.qmul.ac.uk/news/5573/summer-research-internships-for-undergraduate-students/'
+    body+=f'''<section class="entry"><h2>Undergraduate research</h2><div>
+    <article><h3>Ivet Lobo · 2026</h3>
+    <p>In her {link(internships,"summer research project")}, Ivet compared AI and machine learning methods with integer optimisation for combinatorial search.</p></article>
+    <article><h3>Pranav Ramanathan · 2025</h3>
+    <p>Pranav began working on the no-three-in-line problem as a {link(article,"STRIDE intern at Queen Mary")}. The project led to a {link(puburl("2512.11469"),"joint paper")} comparing classical optimisation, transformers and reinforcement learning.</p></article>
+    </div></section>'''
     body+='<section class="collab" id="coauthors"><h2>Coauthors</h2><p>Choose a name to see our joint papers.</p><ul>'
     def surname(name): return normal(re.sub(r'^([A-Z]\. )+','',name))
     for a in sorted(count,key=surname):
